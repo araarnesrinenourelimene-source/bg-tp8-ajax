@@ -1,0 +1,181 @@
+body {
+    font-family: Calibri, Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+}
+
+#table_container {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #e4edf3;
+}
+
+#table_container table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+#entete th {
+    background-color: #0a7cc0;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    border: 2px solid #fafafa;
+}
+
+.col_text {
+    text-align: left;
+    padding: 10px;
+    width: 35%;
+    border: 2px solid #fafafa;
+    background-color: #ffffff;
+}
+
+.col_number {
+    text-align: center;
+    padding: 10px;
+    width: 10%;
+    border: 2px solid #fafafa;
+    background-color: #ffffff;
+}
+
+.col_chkbox {
+    text-align: center;
+    padding: 10px;
+    width: 5%;
+    border: 2px solid #fafafa;
+    background-color: #ffffff;
+}
+
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+    background-color: #eeeeee;
+}
+
+#btn_container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+#form_container {
+    width: 50%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #e4edf3;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form_label {
+    display: inline-block;
+    width: 80px;
+}
+
+.form_field {
+    padding: 5px;
+    width: 60%;
+}
+
+.btn-add,
+.btn-del,
+.btn-consol,
+.btn-cancel {
+    padding: 8px 15px;
+    margin-top: 10px;
+    border: none;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-add {
+    background-color: #12b312;
+}
+
+.btn-del {
+    background-color: #ff0000;
+}
+
+.btn-consol {
+    background-color: #c08a00;
+}
+
+.btn-cancel {
+    background-color: #0a6fc2;
+}
+
+#form_container,
+#form_edit_container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 10px 0;
+    padding: 0;
+    width: auto;
+    background-color: transparent;
+}
+
+#form_container input,
+#form_edit_container input {
+    flex: 1;
+    padding: 5px;
+}
+
+#form_container button,
+#form_edit_container button {
+    margin-top: 0;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.btn-actualiser {
+    background-color: black;
+    height: 32px;
+    cursor: pointer;
+    border: 0px;
+    color: white;
+    font-weight: bold;
+}
+
+.col_edit {
+    text-align: center;
+    width: 10%;
+    padding: 10px;
+    border: 2px solid #fafafa;
+    background-color: #ffffff;
+}
+
+.col_edit button {
+    border: 1px solid #cccccc;
+    background-color: #f0f0f0;
+    color: #555555;
+    cursor: pointer;
+}
+
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn-console {
+    padding: 8px 15px;
+    border: none;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #c08a00;
+}
+
+#container_btn .btn-del {
+    margin-top: 0;
+}

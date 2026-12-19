@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Data</title>
+</head>
+<body>
+    <h1>Contenu de Persons (Exo 1)</h1>
+
+    <table border="1" cellpadding="1"  bordercolor="black">
+        <tr>
+            <th>No</th>
+            <th>Nom</th>
+            <th>Prenom</th>
+            <th>Points</th>
+        </tr>
+
+        {% for personne in persons %}
+        <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ personne.nom }}</td>
+            <td>{{ personne.prenom }}</td>
+            <td>{{ personne.points }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
